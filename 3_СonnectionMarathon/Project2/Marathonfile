@@ -1,0 +1,13 @@
+name: "My tests"
+outputDir: "marathon-output"
+debug: false
+
+vendorConfiguration:
+  type: "Android"
+  androidSdk: "~/Android/Sdk"
+  applicationApk: "dist/app-debug.apk"
+  testApplicationApk: "dist/app-debug-androidTest.apk"
+
+uncompletedTestRetryQuota: 1
+
+

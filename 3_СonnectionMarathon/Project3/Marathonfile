@@ -1,0 +1,32 @@
+name: "My tests"
+outputDir: "marathon-output"
+debug: false
+
+filteringConfiguration:
+  allowlist:
+    - type: "fully-qualified-class-name"
+      values:
+        - "com.example.MainActivityAllureTest"
+        - "com.example.ConsoleActivityTest"
+  
+  blocklist:
+    - type: "method"
+      values:
+        - "testVmState"
+        - "testUnsafeAccess"
+        - "testThatWillNotSeeTheLightOfDay"
+        - "testExternalFilePresent"
+        - "testExternalFolderPresent"
+        - "testTextFlaky"
+        - "testTextFlaky5"
+        - "testTextFlaky7"
+        - "testTextFlaky8"
+        - "test"
+
+vendorConfiguration:
+  type: "Android"
+  androidSdk: "~/Android/Sdk"
+  applicationApk: "dist/app-debug.apk"
+  testApplicationApk: "dist/app-debug-androidTest.apk"
+  
+uncompletedTestRetryQuota: 1
